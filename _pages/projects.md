@@ -6,6 +6,16 @@ permalink: /projects/
 
 Dieser Auszug aus meinen Projektaufträgen stellt das breite Spektrum meiner Expertise dar. Für ausführlichere Informationen sprechen Sie mich gerne an.
 
+*Senior Cloud Architekt – Konzeption, Implementierung und Einführung eines unternehmensweiten Data Mesh für ein weltweit führendes Logistikunternehmen*
+
+- Cloud-native integrative Datenplattform mit den Haupttechnologien Snowflake, Kafka, S3 und OpenAPI
+- Konzeption der Produkt Roadmap
+- Konzeption der Onboarding-Prozesse für neue Datenprodukte im Data Mesh
+- Beratung der Datenproduktteams bei Design und Implementierung
+- Konzeption der Entwicklungs- und Betriebsprozesse im DevOps-Team
+- Beratung des Programmmanagements
+- Beratung bei der Gestaltung des Scrum-Prozesses
+
 *Senior Systemarchitekt – Neuimplementierung des Kernsystems für ein führendes Inkassounternehmen*
 
 - Microservices-Architektur
